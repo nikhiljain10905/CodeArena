@@ -1,0 +1,64 @@
+# Environment & Secrets (NEVER commit real secrets or API keys)
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.pem
+*.key
+*.crt
+secrets/
+credentials*.json
+
+# Downloads & Local Data Cache
+data/downloads/
+data/cache/
+backend/data/downloads/
+backend/data/cache/
+**/downloads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ML Artifacts (keep folder structure, ignore large trained binaries)
+backend/ml/artifacts/*.pkl
+backend/ml/artifacts/*.txt
+backend/ml/artifacts/*.lgb
+backend/ml/artifacts/*.joblib
+
+# Node.js & Next.js 15
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/coverage/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Logs & OS Files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
